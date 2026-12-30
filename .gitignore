@@ -1,0 +1,4 @@
+# Temporary and local files
+temp_repo/
+.DS_Store
+Thumbs.db
